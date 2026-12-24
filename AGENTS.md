@@ -3,19 +3,6 @@
 A minimal Docker image wrapping [HTTPie](https://httpie.io), based on Alpine
 (`apk add httpie`).
 
-## Project Layout
-
-```text
-.
-├── Dockerfile              # Alpine + httpie (py3-setuptools + httpie)
-├── docker-entrypoint.sh    # ENTRYPOINT script
-├── README.md
-├── .pre-commit-config.yaml
-└── .github/workflows/
-    ├── docker-publish.yml  # Build, test, push to Docker Hub + GHCR
-    └── shellcheck.yml      # Lints docker-entrypoint.sh
-```
-
 ## Build / Run Commands
 
 ```bash
